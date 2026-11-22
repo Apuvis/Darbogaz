@@ -4,8 +4,13 @@ Welcome to **Bottleneck**! This project is our very first GameJam experience, bu
 
 When presented with the jam's theme, **"Harmony"**, we decided to interpret it from a technical perspective: The delicate balance and synergy between computer hardware components. 
 
+### 🎬 Gameplay Trailer
+Watch our official GameJam showcase on YouTube to see the mechanics, mini-games, and harmony system in action:
+
+👉 **[Watch the Gameplay Trailer on YouTube](https://youtu.be/DK5aQ-MYrCU)**
+
 ### 🎮 The Concept
-A computer can only perform as well as its weakest link. In *Bug Butcher*, your goal is to manage a PC system by maintaining absolute harmony between the **CPU**, **GPU**, and **RAM**. 
+A computer can only perform as well as its weakest link. In *Bottleneck*, your goal is to manage a PC system by maintaining absolute harmony between the **CPU**, **GPU**, and **RAM**. 
 
 If you upgrade one component too much while neglecting the others, you will disrupt the system's harmony and cause a **Bottleneck** (Darboğaz). A bottleneck drastically reduces your system's efficiency multiplier, making it harder to reach your ultimate goal of 100% system completion.
 
@@ -31,5 +36,5 @@ If you upgrade one component too much while neglecting the others, you will disr
 
 ### 🎵 Credits & Disclaimer
 * **Art, SFX & Code:** All core mechanics, pixel art, and sound effects were custom-made by our team during the jam.
-* **Ending Video Audio:** The background beat used in the ending cinematic is an instrumental version of the track *"Bombalar Hedef Bulur"*. All copyright and ownership of this specific instrumental belong to its original creator (**Sansar Salvo**). It is used here strictly for non-commercial, educational, and creative purposes for this GameJam submission.ch your ultimate goal of 100% system completion.
+* **Ending Video Audio:** The background beat used in the ending cinematic is an instrumental version of the track *"Bombalar Hedef Bulur"*. All copyright and ownership of this specific instrumental belong to its original creator (**Sansar Salvo**). It is used here strictly for non-commercial, educational, and creative purposes for this GameJam submission.
 ✨ 
